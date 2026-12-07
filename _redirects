@@ -39,6 +39,9 @@
 # ── Legacy/orphaned URLs flagged as 404 in Google Search Console ──
 /refund-returns/    /refund-and-returns/   301
 /blog/shop.html     /shop/                 301
+/terms-conditions/  /terms-and-conditions/ 301
+/terms-conditions   /terms-and-conditions/ 301
+/blog/wholesale.html  /wholesale/          301
 
 # ── Security blocks ──────────────────────────────────────────
 /wp-admin/*    /   301
