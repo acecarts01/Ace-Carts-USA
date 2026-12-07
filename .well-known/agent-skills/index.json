@@ -2,12 +2,12 @@
   "$schema": "https://agentskills.io/schema/v0.2.0/index.json",
   "name": "Ace Ultra Premium Carts",
   "url": "https://acecarts.org",
-  "description": "Premium vape products — 130+ flavors, ships from Los Angeles. Adults 21+ only.",
+  "description": "Online shop selling the Ace Ultra Premium range (2G Gen 4, 4G Dual Gen 2, Love, Spring, Black Badge and Signature collections, gummies, wholesale master boxes) — 100+ products, ships from Los Angeles. Adults 21+ only.",
   "skills": [
     {
       "name": "browse-products",
       "type": "navigation",
-      "description": "Browse the full product catalog by category (disposables, cartridges, Love Edition, Spring Edition, Black Badge, 4G Gen 2, gummies)",
+      "description": "Browse the full product catalog by category (2G and 4G disposables, Love Edition, Spring Edition, Black Badge, 4G Gen 2, gummies)",
       "url": "https://acecarts.org/shop/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
