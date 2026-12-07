@@ -134,7 +134,8 @@ const PRODUCTS = [
   {id:718,img:'ace-ultra-signature-gold-25pcs.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — 25 PCS',variant:'2G · 25 Units',price:400.00,badge:'ws',desc:'25-unit Signature Gold Collection 2G variety master box. All mixed Signature flavors — Banana Taffy, Berry Ice, Fruit Loops, Grape Stars, Mango Bliss, Peach Paradise, and more.',tags:['signature gold','25pcs']},
 
   /* ── GUMMIES ── */
-  {id:801,img:'ace-ultra-premium-gummies.webp',cat:'Ace Ultra Gummies',tag:'gummies',name:'Ace of Spades Ultra Premium Gummies',variant:'Mixed Flavors Pack',price:24.99,badge:'new',desc:'Ace of Spades Ultra Premium Gummies — mixed flavors pack. First edible in the lineup. Adults 21+.',tags:['gummies','edibles','ace of spades']}
+  {id:801,img:'ace-ultra-premium-gummies.webp',cat:'Ace Ultra Gummies',tag:'gummies',name:'Ace of Spades Ultra Premium Gummies',variant:'Mixed Flavors Pack',price:24.99,badge:'new',desc:'Ace of Spades Ultra Premium Gummies — mixed flavors pack. First edible in the lineup. Adults 21+.',tags:['gummies','edibles','ace of spades']},{id:901,img:'ace-ultra-510-liquid-diamond-5pack.jpg',cat:'510 Liquid Diamond',tag:'510',name:'510 Liquid Diamond — 5-Pack',variant:'510 Thread · 5 Units Assorted',price:150.00,badge:'new',desc:'5-pack of Ace Ultra Premium 510 Liquid Diamond cartridges, assorted flavors. Threads onto any standard 510 battery. Adults 21+.',tags:['510','liquid diamond','cartridge']},
+  {id:902,img:'ace-ultra-510-liquid-diamond-100pcs.jpg',cat:'510 Liquid Diamond',tag:'510',name:'510 Liquid Diamond — 100 PCS Master Box',variant:'510 Thread · 100 Units Master Box',price:2200.00,badge:'ws',desc:'100-unit wholesale master box of Ace Ultra Premium 510 Liquid Diamond cartridges, assorted flavors. Maximum wholesale volume. Adults 21+.',tags:['510','liquid diamond','cartridge','100pcs']},
 ];
 
 const FEATURED_IDS = [101,107,201,209,221,304,306,414,501,512,601,614,703,801];
