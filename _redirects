@@ -50,3 +50,19 @@
 
 # ── Trailing-slash enforcement (no double slashes) ───────────
 # Cloudflare Pages handles this natively — no rule needed
+
+
+# ── Product merges (duplicate SKUs consolidated, Phase 3 keyword audit, 2026-12-07) ──
+/products/4g-mixed-flavors-10-pcs/               /products/ace-ultra-4g-mixed-10-pcs/               301
+/products/4g-premium-100-pcs/               /products/ace-ultra-4g-100-pcs-box/               301
+/products/ace-ultra-4g-25-pcs-box/               /products/4g-premium-25-pcs/               301
+/products/ace-ultra-4g-50-pcs-box/               /products/4g-premium-50-pcs/               301
+/products/black-badge-10-pcs-mixed/               /products/black-badge-10-pcs/               301
+/products/black-badge-100-pcs/               /products/black-badge-100-pcs-master-box/               301
+/products/black-badge-50-pcs-master-box/               /products/black-badge-50-pcs/               301
+/products/love-edition-100-pcs-master-box/               /products/love-edition-100-pcs/               301
+/products/love-edition-25-pcs/               /products/love-edition-25-pcs-master-box/               301
+/products/signature-gold-10-pcs-mixed/               /products/signature-gold-10-pcs/               301
+/products/signature-gold-100-pcs-master-box/               /products/signature-gold-100-pcs/               301
+/products/signature-gold-25-pcs-master-box/               /products/signature-gold-25-pcs/               301
+/products/ace-ultra-premium-4g-disposable/               /products/ace-ultra-4g-disposable/               301
