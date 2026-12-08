@@ -22,11 +22,14 @@ https://acecarts.org/products/4th-gen-2g-25-pcs-box/
 https://acecarts.org/products/4th-gen-2g-50-pcs-box/
 https://acecarts.org/products/510-liquid-diamond-100-pcs-master-box/
 https://acecarts.org/products/510-liquid-diamond-5-pack/
+https://acecarts.org/products/acapulco-sunrise/
 https://acecarts.org/products/ace-of-spades-ultra-premium-gummies/
 https://acecarts.org/products/ace-ultra-2g-mixed-10-pcs/
 https://acecarts.org/products/ace-ultra-4g-100-pcs-box/
 https://acecarts.org/products/ace-ultra-4g-disposable/
 https://acecarts.org/products/ace-ultra-4g-mixed-10-pcs/
+https://acecarts.org/products/ace-ultra-premium-live-resin/
+https://acecarts.org/products/ace-world-edition/
 https://acecarts.org/products/alien-electric-green-apple/
 https://acecarts.org/products/apple-cooler/
 https://acecarts.org/products/banana-taffy/
@@ -57,6 +60,7 @@ https://acecarts.org/products/fire-og/
 https://acecarts.org/products/fruit-loops/
 https://acecarts.org/products/ghost-train/
 https://acecarts.org/products/gingerbread/
+https://acecarts.org/products/glow-in-the-dark-2g-disposable/
 https://acecarts.org/products/gold-prestige-edition-2g/
 https://acecarts.org/products/granny-smith-swirl/
 https://acecarts.org/products/grape-stars/
@@ -76,6 +80,7 @@ https://acecarts.org/products/lunar-lychee-ice/
 https://acecarts.org/products/lychee-blossom/
 https://acecarts.org/products/lychee-sorbet/
 https://acecarts.org/products/mango-bliss/
+https://acecarts.org/products/midnight-berry/
 https://acecarts.org/products/mojito/
 https://acecarts.org/products/muffin-magic/
 https://acecarts.org/products/mystic-candy/
@@ -91,6 +96,7 @@ https://acecarts.org/products/rainbow-sherbet/
 https://acecarts.org/products/raspberry-kiss/
 https://acecarts.org/products/raspberry-lemonade/
 https://acecarts.org/products/red-velvet/
+https://acecarts.org/products/rose-delight/
 https://acecarts.org/products/rose-serenade/
 https://acecarts.org/products/sapphire-lemon/
 https://acecarts.org/products/serenity-cheesecake/
@@ -99,6 +105,7 @@ https://acecarts.org/products/signature-gold-100-pcs/
 https://acecarts.org/products/signature-gold-25-pcs/
 https://acecarts.org/products/signature-gold-50-pcs-master-box/
 https://acecarts.org/products/signature-gold-retailer-bulk-deals/
+https://acecarts.org/products/snozzberry/
 https://acecarts.org/products/sour-fruit-punch/
 https://acecarts.org/products/sour-punch/
 https://acecarts.org/products/special-raspberry-crave/
@@ -108,8 +115,11 @@ https://acecarts.org/products/spring-edition-100-pcs-master-box/
 https://acecarts.org/products/spring-edition-25-pcs-master-box/
 https://acecarts.org/products/strawberry-dream/
 https://acecarts.org/products/tigers-blood/
+https://acecarts.org/products/tropical-thunder/
 https://acecarts.org/products/vanilla-dream/
+https://acecarts.org/products/watermelon-frost/
 https://acecarts.org/products/watermelon-mint/
+https://acecarts.org/products/white-gummi/
 https://acecarts.org/products/zombie-zest/
 https://acecarts.org/blog/ace-ultra-2g-vs-4g-disposable-comparison/
 https://acecarts.org/blog/ace-ultra-4g-gen2-complete-review/
