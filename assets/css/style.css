@@ -422,6 +422,8 @@ img{display:block;max-width:100%;height:auto;}a{color:inherit;text-decoration:no
   align-items:center;
   gap:12px;
 }
+.site-nav{display:flex;align-items:center;flex-wrap:nowrap;flex-shrink:0;}
+.nav-drop{display:inline-flex;align-items:center;}
 
 
 
