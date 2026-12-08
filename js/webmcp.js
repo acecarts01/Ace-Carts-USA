@@ -22,7 +22,7 @@
       },
       {
         name: "order_via_whatsapp",
-        description: "Start a WhatsApp order. Minimum order $100 USD.",
+        description: "Start a WhatsApp order. Minimum order $150 USD.",
         inputSchema: {
           type: "object",
           properties: {

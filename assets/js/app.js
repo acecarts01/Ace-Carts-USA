@@ -117,7 +117,7 @@ const PRODUCTS = [
   {id:714,img:'ace-ultra-premium-gold-prestige-edition-2g-disposable.webp',cat:'Wholesale',tag:'wholesale',name:'Gold Prestige Edition 2G',variant:'Single · Signature Collection',price:25.00,badge:'new',desc:'Gold Prestige Edition 2G — available single or bulk.',tags:['gold prestige','signature']},
   {id:715,img:'ace-ultra-premium-signature-gold-retailer-bulk-deals.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — Retailer Bulk',variant:'Retailer Bulk Deals',price:200.00,badge:'ws',desc:'Signature Gold retailer bulk deals for licensed dispensaries and resellers. Contact us via WhatsApp for custom volume pricing. All Signature Collection flavors available in bulk.',tags:['signature gold','retailer']},
   {id:716,img:'ace-ultra-signature-gold-100pcs.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — 100 PCS',variant:'2G · 100 Units',price:1500.00,badge:'ws',desc:'100-unit Signature Gold Collection 2G master box. Maximum wholesale volume. All mixed Signature flavors — Banana Taffy, Berry Bash, Berry Ice, Bubblegum Burst, Mango Bliss, and more.',tags:['signature gold','100pcs']},
-  {id:717,img:'ace-ultra-signature-gold-10pcs.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — 10 PCS',variant:'2G · 10 Units Mixed',price:200.00,badge:'ws',desc:'10-unit Signature Gold Collection 2G mixed flavors wholesale pack. All Signature flavors at entry wholesale pricing. Perfect for new dispensary accounts. Min order $100 USD.',tags:['signature gold','10pcs']},
+  {id:717,img:'ace-ultra-signature-gold-10pcs.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — 10 PCS',variant:'2G · 10 Units Mixed',price:200.00,badge:'ws',desc:'10-unit Signature Gold Collection 2G mixed flavors wholesale pack. All Signature flavors at entry wholesale pricing. Perfect for new dispensary accounts. Min order $150 USD.',tags:['signature gold','10pcs']},
   {id:718,img:'ace-ultra-signature-gold-25pcs.webp',cat:'Wholesale',tag:'wholesale',name:'Signature Gold — 25 PCS',variant:'2G · 25 Units',price:400.00,badge:'ws',desc:'25-unit Signature Gold Collection 2G variety master box. All mixed Signature flavors — Banana Taffy, Berry Ice, Fruit Loops, Grape Stars, Mango Bliss, Peach Paradise, and more.',tags:['signature gold','25pcs']},
 
   /* ── GUMMIES ── */
@@ -225,7 +225,7 @@ function renderCartDrawer(){
   if(!body)return;
   const total=getSubtotal();
   if(sub)sub.textContent='$'+total.toFixed(2);
-  if(notice)notice.style.display=(total>0&&total<100)?'block':'none';
+  if(notice)notice.style.display=(total>0&&total<150)?'block':'none';
   if(cart.length===0){body.innerHTML='<div class="drawer-empty"><span>🛒</span>Your cart is empty.</div>';return;}
   body.innerHTML=cart.map(item=>{
     const src=imgSrc(item);
@@ -250,7 +250,7 @@ function toggleCart(){
   document.getElementById('cart-drawer').classList.toggle('open');
   renderCartDrawer();
 }
-function checkout(){if(getSubtotal()<100){showToast('Minimum order $100 USD');return;}window.location.href='/checkout/';}
+function checkout(){if(getSubtotal()<150){showToast('Minimum order $150 USD');return;}window.location.href='/checkout/';}
 function applyCoupon(){
   const v=(document.getElementById('coupon-input')?.value||'').toUpperCase().trim();
   if(v==='ACECRYPTO1')showToast('✅ ACECRYPTO1 applied — 5% off!');

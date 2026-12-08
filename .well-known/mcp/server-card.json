@@ -24,7 +24,7 @@
       "ordering": "human_ordering_only — WhatsApp, Telegram, or on-site order form",
       "payment": ["crypto-BTC", "crypto-ETH", "crypto-USDT", "crypto-SOL", "crypto-XRP", "crypto-BNB"],
       "currency": "USD",
-      "minimumOrder": "100",
+      "minimumOrder": "150",
       "freeShipping": "250",
       "ships": "US domestic and international"
     }

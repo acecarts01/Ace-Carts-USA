@@ -14,7 +14,7 @@
     {
       "name": "order-via-whatsapp",
       "type": "commerce",
-      "description": "Start an order via WhatsApp. Minimum order $100 USD.",
+      "description": "Start an order via WhatsApp. Minimum order $150 USD.",
       "url": "https://wa.me/14482348667",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
