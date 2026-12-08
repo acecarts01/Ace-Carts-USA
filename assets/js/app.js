@@ -297,6 +297,25 @@ function toggleMobShopDrop(el){
   if (!el) return;
   el.classList.toggle('open');
 }
+function toggleHeaderSearch(){
+  var panel = document.getElementById('header-search-panel');
+  if (!panel) return;
+  var opening = !panel.classList.contains('open');
+  panel.classList.toggle('open');
+  if (opening) {
+    setTimeout(function(){
+      var input = document.getElementById('header-search-input');
+      if (input) input.focus();
+    }, 50);
+  }
+}
+function submitHeaderSearch(e){
+  if (e) e.preventDefault();
+  var input = document.getElementById('header-search-input');
+  var term = (input && input.value || '').trim();
+  window.location.href = term ? '/shop/?s=' + encodeURIComponent(term) : '/shop/';
+  return false;
+}
 function enterSite(){
   sessionStorage.setItem('ace_age','1');
   const ag=document.getElementById('age-gate');

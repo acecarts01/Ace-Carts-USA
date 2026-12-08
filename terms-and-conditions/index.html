@@ -29,7 +29,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://acecarts.org/terms-and-conditions/">
 <meta property="og:image" content="https://acecarts.org/assets/images/hero-slide-1.webp">
-<meta property="og:updated_time" content="2026-08-12T00:00:00+00:00">
+<meta property="og:updated_time" content="2026-12-09T00:00:00+00:00">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@acecarts">
@@ -59,9 +59,11 @@
         <hr>
         <a href="/shop/?cat=wholesale">Wholesale Master Boxes</a>
       </div>
-    </div><a href="/contact/" class="nav-a">Contact</a></nav>
-  <div class="h-actions"><button class="h-icon h-cart" onclick="toggleCart()" aria-label="Cart">🛒<span class="cart-badge"></span></button><button class="hamburger" onclick="toggleMobNav()" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
-</div></header>
+    </div>
+</nav>
+  <div class="h-actions"><button class="h-icon" onclick="toggleHeaderSearch()" title="Search" aria-label="Search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button><button class="h-icon h-cart" onclick="toggleCart()" aria-label="Cart">🛒<span class="cart-badge"></span></button><button class="hamburger" onclick="toggleMobNav()" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div><div id="header-search-panel"><form class="header-search-form" onsubmit="return submitHeaderSearch(event)"><input type="search" id="header-search-input" placeholder="Search products…" aria-label="Search products"><button type="submit">Search</button></form></div>
+</header>
 <div id="mob-nav" role="dialog" aria-modal="true" aria-label="Mobile navigation">
   <div class="mob-nav-inner">
     <button class="mob-close" onclick="toggleMobNav()" aria-label="Close menu">&#215;</button>
@@ -82,10 +84,8 @@
       </div>
     </div>
     <a class="mob-nav-a" href="/blog/" onclick="toggleMobNav()">Blog</a>
-    <a class="mob-nav-a" href="/how-to-order/" onclick="toggleMobNav()">How to Order</a>
-    <a class="mob-nav-a" href="/wholesale/" onclick="toggleMobNav()">Wholesale</a>
     <a class="mob-nav-a" href="/about/" onclick="toggleMobNav()">About</a>
-    <a class="mob-nav-a" href="/contact/" onclick="toggleMobNav()">Contact</a>
+    <a class="mob-nav-a" href="/wholesale/" onclick="toggleMobNav()">Wholesale</a>
     <div style="margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:12px;">
       <a href="https://wa.me/14482348667" target="_blank" rel="noopener"
          class="btn btn-gold" style="justify-content:center;font-size:13px;min-height:48px;"
