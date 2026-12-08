@@ -293,6 +293,10 @@ function toggleMobNav(){
   // Lock body scroll when nav is open
   document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
 }
+function toggleMobShopDrop(el){
+  if (!el) return;
+  el.classList.toggle('open');
+}
 function enterSite(){
   sessionStorage.setItem('ace_age','1');
   const ag=document.getElementById('age-gate');

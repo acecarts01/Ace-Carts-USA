@@ -162,7 +162,23 @@
   </a>
   <nav class="site-nav">
     <a href="/" class="nav-a">Home</a>
-    <a href="/shop/" class="nav-a">Shop</a>
+    <div class="nav-drop">
+      <a href="/shop/" class="nav-a">Shop <span class="nav-drop-caret">&#9662;</span></a>
+      <div class="nav-drop-menu">
+        <a href="/shop/">All Products</a>
+        <hr>
+        <a href="/collections/signature-gold/">Signature Gold Collection</a>
+        <a href="/collections/disposable-vapes/">Disposable Vapes</a>
+        <a href="/collections/love-edition/">Love Edition</a>
+        <a href="/collections/spring-edition/">Spring Edition</a>
+        <a href="/collections/black-badge/">Black Badge Collection</a>
+        <a href="/collections/4g-dual/">4G Gen 2</a>
+        <a href="/shop/?cat=510">510 Liquid Diamond</a>
+        <a href="/shop/?cat=gummies">Gummies</a>
+        <hr>
+        <a href="/shop/?cat=wholesale">Wholesale Master Boxes</a>
+      </div>
+    </div>
     <a href="/blog/" class="nav-a active">Blog</a>
     <a href="/how-to-order/" class="nav-a">How to Order</a>
     <a href="/wholesale/" class="nav-a">Wholesale</a>
@@ -182,7 +198,21 @@
   <div class="mob-nav-inner">
     <button class="mob-close" onclick="toggleMobNav()" aria-label="Close menu">&#215;</button>
     <a class="mob-nav-a" href="/" onclick="toggleMobNav()">Home</a>
-    <a class="mob-nav-a" href="/shop/" onclick="toggleMobNav()">Shop</a>
+    <div class="mob-nav-drop" id="mobShopDrop">
+      <button type="button" class="mob-nav-drop-toggle" onclick="toggleMobShopDrop(document.getElementById('mobShopDrop'))">Shop <span class="mob-nav-drop-caret">&#9662;</span></button>
+      <div class="mob-nav-drop-list">
+        <a href="/shop/" onclick="toggleMobNav()">All Products</a>
+        <a href="/collections/signature-gold/" onclick="toggleMobNav()">Signature Gold Collection</a>
+        <a href="/collections/disposable-vapes/" onclick="toggleMobNav()">Disposable Vapes</a>
+        <a href="/collections/love-edition/" onclick="toggleMobNav()">Love Edition</a>
+        <a href="/collections/spring-edition/" onclick="toggleMobNav()">Spring Edition</a>
+        <a href="/collections/black-badge/" onclick="toggleMobNav()">Black Badge Collection</a>
+        <a href="/collections/4g-dual/" onclick="toggleMobNav()">4G Gen 2</a>
+        <a href="/shop/?cat=510" onclick="toggleMobNav()">510 Liquid Diamond</a>
+        <a href="/shop/?cat=gummies" onclick="toggleMobNav()">Gummies</a>
+        <a href="/shop/?cat=wholesale" onclick="toggleMobNav()">Wholesale Master Boxes</a>
+      </div>
+    </div>
     <a class="mob-nav-a" href="/blog/" onclick="toggleMobNav()">Blog</a>
     <a class="mob-nav-a" href="/how-to-order/" onclick="toggleMobNav()">How to Order</a>
     <a class="mob-nav-a" href="/wholesale/" onclick="toggleMobNav()">Wholesale</a>
